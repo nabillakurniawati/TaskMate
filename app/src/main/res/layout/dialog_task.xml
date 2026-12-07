@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_card">
+
+    <!-- Header Banner -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="20dp"
+        android:background="@drawable/bg_dialog_header">
+
+        <ImageView
+            android:id="@+id/imgDialogIcon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_edit"
+            app:tint="#FFFFFF"
+            android:contentDescription="Edit Icon" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <TextView
+                android:id="@+id/tvDialogTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tambah Tugas Baru"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:fontFamily="@font/poppins"
+                android:textFontWeight="700" />
+
+            <TextView
+                android:id="@+id/tvDialogSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Isi formulir di bawah ini dengan lengkap"
+                android:textColor="#F8E2E6"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="450dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Field 1: Task Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Tugas"
+                android:textColor="@color/pink_rose_dark"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:textFontWeight="600"
+                android:drawableStart="@drawable/ic_edit"
+                android:drawablePadding="6dp" />
+
+            <EditText
+                android:id="@+id/etTaskTitle"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="Contoh: Laporan Praktikum Mobile"
+                android:textColorHint="@color/muted"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                android:background="@drawable/bg_search_input"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:layout_marginTop="6dp"
+                android:maxLines="1"
+                android:inputType="textCapWords" />
+
+            <!-- Field 2: Course Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mata Kuliah"
+                android:textColor="@color/pink_rose_dark"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:textFontWeight="600"
+                android:drawableStart="@drawable/ic_course"
+                android:drawablePadding="6dp"
+                android:layout_marginTop="14dp" />
+
+            <EditText
+                android:id="@+id/etTaskCourse"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="Contoh: Pemrograman Mobile"
+                android:textColorHint="@color/muted"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                android:background="@drawable/bg_search_input"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:layout_marginTop="6dp"
+                android:maxLines="1"
+                android:inputType="textCapWords" />
+
+            <!-- Field 3: Description -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Deskripsi Tugas (Opsional)"
+                android:textColor="@color/pink_rose_dark"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:textFontWeight="600"
+                android:drawableStart="@drawable/ic_info"
+                android:drawablePadding="6dp"
+                android:layout_marginTop="14dp" />
+
+            <EditText
+                android:id="@+id/etTaskDescription"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:hint="Tambahkan rincian atau catatan tugas..."
+                android:textColorHint="@color/muted"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                android:background="@drawable/bg_search_input"
+                android:padding="12dp"
+                android:gravity="top|start"
+                android:layout_marginTop="6dp"
+                android:inputType="textMultiLine" />
+
+            <!-- Field 4: Deadline Date -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tenggat Waktu (Deadline)"
+                android:textColor="@color/pink_rose_dark"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:textFontWeight="600"
+                android:drawableStart="@drawable/ic_calendar"
+                android:drawablePadding="6dp"
+                android:layout_marginTop="14dp" />
+
+            <EditText
+                android:id="@+id/etTaskDeadline"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="Klik untuk memilih tanggal"
+                android:textColorHint="@color/muted"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:fontFamily="@font/poppins"
+                android:background="@drawable/bg_search_input"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:layout_marginTop="6dp"
+                android:focusable="false"
+                android:clickable="true" />
+
+            <!-- Field 5: Cute Priority Chips Selector -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tingkat Prioritas"
+                android:textColor="@color/pink_rose_dark"
+                android:textSize="12sp"
+                android:fontFamily="@font/poppins"
+                android:textFontWeight="600"
+                android:drawableStart="@drawable/ic_target"
+                android:drawablePadding="6dp"
+                android:layout_marginTop="14dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:id="@+id/btnPriorityHigh"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1"
+                    android:text="Tinggi"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/poppins"
+                    android:textFontWeight="600"
+                    android:gravity="center"
+                    android:background="@drawable/bg_chip_active"
+                    android:layout_marginEnd="6dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    android:id="@+id/btnPriorityMedium"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1"
+                    android:text="Sedang"
+                    android:textColor="@color/pink_rose_dark"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/poppins"
+                    android:textFontWeight="600"
+                    android:gravity="center"
+                    android:background="@drawable/bg_chip_inactive"
+                    android:layout_marginEnd="6dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    android:id="@+id/btnPriorityLow"
+                    android:layout_width="0dp"
+                    android:layout_height="38dp"
+                    android:layout_weight="1"
+                    android:text="Santai"
+                    android:textColor="@color/pink_rose_dark"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/poppins"
+                    android:textFontWeight="600"
+                    android:gravity="center"
+                    android:background="@drawable/bg_chip_inactive"
+                    android:clickable="true"
+                    android:focusable="true" />
+            </LinearLayout>
+
+            <!-- Buttons Action Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="22dp">
+
+                <Button
+                    android:id="@+id/btnCancelTask"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="Batal"
+                    android:textAllCaps="false"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/poppins"
+                    android:textFontWeight="600"
+                    android:textColor="@color/pink_rose_dark"
+                    android:background="@drawable/bg_chip_inactive"
+                    app:backgroundTint="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btnSaveTask"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="Simpan"
+                    android:textAllCaps="false"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/poppins"
+                    android:textFontWeight="600"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/bg_btn_gradient"
+                    app:backgroundTint="@null" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

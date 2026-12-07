@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Perfect Base Circle -->
+    <path
+        android:fillColor="#F8E2E6"
+        android:pathData="M50,0A50,50 0 1,1 50,100A50,50 0 1,1 50,0Z"/>
+    <path
+        android:fillColor="#C98895"
+        android:pathData="M50,3A47,47 0 1,1 50,97A47,47 0 1,1 50,3Z"/>
+    <path
+        android:fillColor="#FFF5F7"
+        android:pathData="M50,6A44,44 0 1,1 50,94A44,44 0 1,1 50,6Z"/>
+
+    <!-- Bear Ears -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M28,26A10,10 0 1,0 28,46A10,10 0 0,0 28,26Z"/>
+    <path
+        android:fillColor="#DAABB5"
+        android:pathData="M28,30A6,6 0 1,0 28,42A6,6 0 0,0 28,30Z"/>
+
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M72,26A10,10 0 1,0 72,46A10,10 0 0,0 72,26Z"/>
+    <path
+        android:fillColor="#DAABB5"
+        android:pathData="M72,30A6,6 0 1,0 72,42A6,6 0 0,0 72,30Z"/>
+
+    <!-- Bear Head -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M26,50C26,34 74,34 74,50C74,68 64,76 50,76C36,76 26,68 26,50Z"/>
+
+    <!-- Bear Snout -->
+    <path
+        android:fillColor="#FFF5F7"
+        android:pathData="M40,54C40,48 60,48 60,54C60,64 40,64 40,54Z"/>
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M47,52h6v4h-6Z"/>
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M48,58C48,60 52,60 52,58Z"/>
+
+    <!-- Cute Glasses -->
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M32,44A7,7 0 1,0 32,58A7,7 0 0,0 32,44ZM32,47A4,4 0 1,1 32,55A4,4 0 0,1 32,47Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M68,44A7,7 0 1,0 68,58A7,7 0 0,0 68,44ZM68,47A4,4 0 1,1 68,55A4,4 0 0,1 68,47Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M44,49h12v3h-12Z"/>
+
+    <!-- Hoodie Clothes -->
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M32,72C32,66 40,64 50,64C60,64 68,66 68,72v22H32Z"/>
+</vector>

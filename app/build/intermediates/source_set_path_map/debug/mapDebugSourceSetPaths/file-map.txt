@@ -1,0 +1,39 @@
+com.example.taskmate.app-lifecycle-process-2.6.2-0 C:\Users\Lenovo\.gradle\caches\8.13\transforms\0e2dbe89d1b9aaf9ddba49ca8fbe83e4\transformed\lifecycle-process-2.6.2\res
+com.example.taskmate.app-room-runtime-2.6.1-1 C:\Users\Lenovo\.gradle\caches\8.13\transforms\2838ed4da070f5e0ef802d1ba46b7092\transformed\room-runtime-2.6.1\res
+com.example.taskmate.app-lifecycle-livedata-core-2.6.2-2 C:\Users\Lenovo\.gradle\caches\8.13\transforms\2f234b34d8ec695d9b21c1c88668ac12\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.taskmate.app-material-1.12.0-3 C:\Users\Lenovo\.gradle\caches\8.13\transforms\37757119fa5726a7724b8f0e0fd96054\transformed\material-1.12.0\res
+com.example.taskmate.app-lifecycle-livedata-2.6.2-4 C:\Users\Lenovo\.gradle\caches\8.13\transforms\3871a5c45a916c7d6f51cf77206b15b6\transformed\lifecycle-livedata-2.6.2\res
+com.example.taskmate.app-emoji2-views-helper-1.3.0-5 C:\Users\Lenovo\.gradle\caches\8.13\transforms\3be0f8c6e865b3a390c71dcf96d6c134\transformed\emoji2-views-helper-1.3.0\res
+com.example.taskmate.app-appcompat-1.7.0-6 C:\Users\Lenovo\.gradle\caches\8.13\transforms\3d84b647a2d652b40a5030c99aef2790\transformed\appcompat-1.7.0\res
+com.example.taskmate.app-lifecycle-viewmodel-savedstate-2.6.2-7 C:\Users\Lenovo\.gradle\caches\8.13\transforms\40960e2d19359ff7dc4802f4b778be5f\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.taskmate.app-viewpager2-1.1.0-beta02-8 C:\Users\Lenovo\.gradle\caches\8.13\transforms\4b009659aca07ad68dd51a6387709b01\transformed\viewpager2-1.1.0-beta02\res
+com.example.taskmate.app-cardview-1.0.0-9 C:\Users\Lenovo\.gradle\caches\8.13\transforms\55fb5e4c6a48c82db33444c605a4b9b4\transformed\cardview-1.0.0\res
+com.example.taskmate.app-constraintlayout-2.0.1-10 C:\Users\Lenovo\.gradle\caches\8.13\transforms\5df158260d4fbef37b95bd92923ca33e\transformed\constraintlayout-2.0.1\res
+com.example.taskmate.app-activity-1.8.0-11 C:\Users\Lenovo\.gradle\caches\8.13\transforms\676827c85e88a374e2fecbabf68ea2b2\transformed\activity-1.8.0\res
+com.example.taskmate.app-savedstate-1.2.1-12 C:\Users\Lenovo\.gradle\caches\8.13\transforms\6fff149766b706c83c6edf6e6594c9cd\transformed\savedstate-1.2.1\res
+com.example.taskmate.app-core-ktx-1.13.1-13 C:\Users\Lenovo\.gradle\caches\8.13\transforms\71d187604fb938ed8eb3fea135a4666c\transformed\core-ktx-1.13.1\res
+com.example.taskmate.app-customview-poolingcontainer-1.0.0-14 C:\Users\Lenovo\.gradle\caches\8.13\transforms\7b5fdb19c2eaed7fccd61aa1e66a540d\transformed\customview-poolingcontainer-1.0.0\res
+com.example.taskmate.app-transition-1.5.0-15 C:\Users\Lenovo\.gradle\caches\8.13\transforms\883f95804ee9f1471334c43efbd5aaf5\transformed\transition-1.5.0\res
+com.example.taskmate.app-fragment-1.5.4-16 C:\Users\Lenovo\.gradle\caches\8.13\transforms\89e2129ed899b7c91252545a4a889646\transformed\fragment-1.5.4\res
+com.example.taskmate.app-lifecycle-runtime-2.6.2-17 C:\Users\Lenovo\.gradle\caches\8.13\transforms\8b3c6b5766f38f281697a07e3739fb8d\transformed\lifecycle-runtime-2.6.2\res
+com.example.taskmate.app-profileinstaller-1.3.1-18 C:\Users\Lenovo\.gradle\caches\8.13\transforms\8d74f3fcfc7dfefe5101d06d6026d164\transformed\profileinstaller-1.3.1\res
+com.example.taskmate.app-annotation-experimental-1.4.0-19 C:\Users\Lenovo\.gradle\caches\8.13\transforms\8d87733be28ea893b9e314ff134b7973\transformed\annotation-experimental-1.4.0\res
+com.example.taskmate.app-startup-runtime-1.1.1-20 C:\Users\Lenovo\.gradle\caches\8.13\transforms\90d2bc1bcfd986ee280c73f163ade335\transformed\startup-runtime-1.1.1\res
+com.example.taskmate.app-core-1.13.1-21 C:\Users\Lenovo\.gradle\caches\8.13\transforms\9b1a29069f511d246fef229b876ac635\transformed\core-1.13.1\res
+com.example.taskmate.app-recyclerview-1.3.2-22 C:\Users\Lenovo\.gradle\caches\8.13\transforms\a4a2f633fab987928c3b271526ea9779\transformed\recyclerview-1.3.2\res
+com.example.taskmate.app-sqlite-framework-2.4.0-23 C:\Users\Lenovo\.gradle\caches\8.13\transforms\aa491fda7faed346bf6767f72de58519\transformed\sqlite-framework-2.4.0\res
+com.example.taskmate.app-drawerlayout-1.1.1-24 C:\Users\Lenovo\.gradle\caches\8.13\transforms\b322b88bf1e2663b1664d0fc2086db45\transformed\drawerlayout-1.1.1\res
+com.example.taskmate.app-appcompat-resources-1.7.0-25 C:\Users\Lenovo\.gradle\caches\8.13\transforms\bd3ad04127780fb993905872b4771005\transformed\appcompat-resources-1.7.0\res
+com.example.taskmate.app-lifecycle-viewmodel-2.6.2-26 C:\Users\Lenovo\.gradle\caches\8.13\transforms\cd4ae28d5de765a179359cead2db7de9\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.taskmate.app-emoji2-1.3.0-27 C:\Users\Lenovo\.gradle\caches\8.13\transforms\e6842a50a645e51a187e3cf96d151fd7\transformed\emoji2-1.3.0\res
+com.example.taskmate.app-coordinatorlayout-1.1.0-28 C:\Users\Lenovo\.gradle\caches\8.13\transforms\e7f5a29a7e416fc74782e70fe78b6df8\transformed\coordinatorlayout-1.1.0\res
+com.example.taskmate.app-core-runtime-2.2.0-29 C:\Users\Lenovo\.gradle\caches\8.13\transforms\f5ee865b9f33bf80020b6ef3f7c5f732\transformed\core-runtime-2.2.0\res
+com.example.taskmate.app-sqlite-2.4.0-30 C:\Users\Lenovo\.gradle\caches\8.13\transforms\f6b6dcc9ab5ee1ba25cc77a5ebee9ef4\transformed\sqlite-2.4.0\res
+com.example.taskmate.app-pngs-31 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\build\generated\res\pngs\debug
+com.example.taskmate.app-resValues-32 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\build\generated\res\resValues\debug
+com.example.taskmate.app-updated_navigation_xml-33 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\build\generated\updated_navigation_xml\debug
+com.example.taskmate.app-packageDebugResources-34 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.taskmate.app-packageDebugResources-35 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.taskmate.app-debug-36 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.taskmate.app-debug-37 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\src\debug\res
+com.example.taskmate.app-main-38 C:\Users\Lenovo\AndroidStudioProjects\TaskMate 2\app\src\main\res

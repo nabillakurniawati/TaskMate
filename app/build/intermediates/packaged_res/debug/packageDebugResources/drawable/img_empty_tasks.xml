@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Outer Glow Circle -->
+    <path
+        android:fillColor="#F8E2E6"
+        android:pathData="M60,10A50,50 0 1,0 110,60A50,50 0 0,0 60,10z"/>
+    <!-- Clipboard Board -->
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M35,30h50v70H35z"/>
+    <path
+        android:fillColor="#DAABB5"
+        android:pathData="M35,30h50v8H35z"/>
+    <!-- Clipboard Clip -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M50,22h20v12H50z"/>
+    <path
+        android:fillColor="#C98895"
+        android:pathData="M55,20h10v6H55z"/>
+    <!-- Check Lines inside Clipboard -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M43,46l4,4 10,-10 2.5,2.5 -12.5,12.5 -6.5,-6.5z"/>
+    <path
+        android:fillColor="#D49BA7"
+        android:pathData="M62,48h15v3H62z"/>
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M43,66l4,4 10,-10 2.5,2.5 -12.5,12.5 -6.5,-6.5z"/>
+    <path
+        android:fillColor="#D49BA7"
+        android:pathData="M62,68h15v3H62z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M43,86l4,4 10,-10 2.5,2.5 -12.5,12.5 -6.5,-6.5z"/>
+    <path
+        android:fillColor="#DAABB5"
+        android:pathData="M62,88h15v3H62z"/>
+    <!-- Cute Gold Stars -->
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M95,20l2,6 6,2 -6,2 -2,6 -2,-6 -6,-2 6,-2z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M20,70l1.5,4.5 4.5,1.5 -4.5,1.5 -1.5,4.5 -1.5,-4.5 -4.5,-1.5 4.5,-1.5z"/>
+</vector>

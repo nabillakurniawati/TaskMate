@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tasks"
+        android:icon="@drawable/ic_nav_tasks"
+        android:title="Daftar Tugas" />
+    <item
+        android:id="@+id/nav_focus"
+        android:icon="@drawable/ic_nav_focus"
+        android:title="Focus Room" />
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/ic_nav_account"
+        android:title="Akun Saya" />
+</menu>

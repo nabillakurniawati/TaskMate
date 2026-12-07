@@ -1,0 +1,274 @@
+[
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_dialog_edit_profile.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\dialog_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_nav_tasks.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_nav_tasks.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_focus_timer.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_focus_timer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\font_poppins.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\font\\poppins.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_user_profile.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_user_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_course.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_course.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_nav_focus.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_nav_focus.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_img_anime_banner.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\img_anime_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_card_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\card_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_priority_chill.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_priority_chill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_priority_urgent.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_priority_urgent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_avatar_3.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\avatar_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_priority_normal.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_priority_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\font_poppins_semibold.ttf.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\font\\poppins_semibold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_chip_inactive.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_chip_inactive.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_avatar_1.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\avatar_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_chip_active.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_chip_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_palette.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_palette.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_card_pink.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_card_pink.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\font_poppins_medium.ttf.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\font\\poppins_medium.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_btn_gradient.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_btn_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\font_poppins_bold.ttf.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\font\\poppins_bold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_img_user_avatar.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\img_user_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_pause.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_fragment_account.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\fragment_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_priority_chill.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_priority_chill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_dialog_select_avatar.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\dialog_select_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_reset.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_reset.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_card_purple.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_card_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_avatar_4.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\avatar_4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_dialog_card.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_dialog_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_search_input.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_search_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_fragment_focus_stats.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\fragment_focus_stats.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_sparkle.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_sparkle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_dialog_task.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\dialog_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_priority_urgent.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_priority_urgent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_avatar_2.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\avatar_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_banner_pattern.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_banner_pattern.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_dialog_header.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_dialog_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_avatar_5.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\avatar_5.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_bell.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_bell.xml"
+    },
+    {
+        "merged": "com.example.taskmate.app-debug-35:/layout_activity_register.xml.flat",
+        "source": "com.example.taskmate.app-main-37:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_priority_normal.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_priority_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_task_background.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\task_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_target.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_target.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_trophy.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_trophy.xml"
+    },
+    {
+        "merged": "com.example.taskmate.app-debug-35:/layout_activity_login.xml.flat",
+        "source": "com.example.taskmate.app-main-37:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_undo.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_undo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_img_empty_tasks.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\img_empty_tasks.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_streak.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_streak.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_header_gradient.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_header_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\layout_fragment_task.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\layout\\fragment_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_nav_account.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_nav_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\font_poppins_regular.ttf.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\font\\poppins_regular.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\drawable_bg_card_teal.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\drawable\\bg_card_teal.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-debug-35:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Lenovo\\.gradle\\daemon\\8.13\\com.example.taskmate.app-main-37:\\menu\\bottom_nav_menu.xml"
+    }
+]

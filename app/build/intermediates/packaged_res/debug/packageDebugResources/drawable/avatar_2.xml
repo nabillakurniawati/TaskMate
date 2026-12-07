@@ -1,0 +1,78 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Perfect Base Circle -->
+    <path
+        android:fillColor="#FFF0F5"
+        android:pathData="M50,0A50,50 0 1,1 50,100A50,50 0 1,1 50,0Z"/>
+    <path
+        android:fillColor="#DAABB5"
+        android:pathData="M50,3A47,47 0 1,1 50,97A47,47 0 1,1 50,3Z"/>
+    <path
+        android:fillColor="#F8E2E6"
+        android:pathData="M50,6A44,44 0 1,1 50,94A44,44 0 1,1 50,6Z"/>
+
+    <!-- Bunny Ears -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,12C28,12 28,38 38,42C42,38 40,12 36,12Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M36,16C31,16 31,34 37,37C39,34 38,16 36,16Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,12C72,12 72,38 62,42C58,38 60,12 64,12Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M64,16C69,16 69,34 63,37C61,34 62,16 64,16Z"/>
+
+    <!-- Cute Ribbon Bow -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M42,36l-8,-4 0,10 8,-4Z"/>
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M58,36l8,-4 0,10 -8,-4Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M48,34A2,2 0 1,1 52,38A2,2 0 1,1 48,34Z"/>
+
+    <!-- Bunny Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,52C28,36 72,36 72,52C72,70 62,78 50,78C38,78 28,70 28,52Z"/>
+
+    <!-- Bunny Body/Dress -->
+    <path
+        android:fillColor="#C98895"
+        android:pathData="M34,74C34,68 42,66 50,66C58,66 66,68 66,74v20H34Z"/>
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M38,48A3.5,5 0 1,0 38,58A3.5,5 0 0,0 38,48Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,49A1.5,1.5 0 1,0 37,52A1.5,1.5 0 0,0 37,49Z"/>
+
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M62,48A3.5,5 0 1,0 62,58A3.5,5 0 0,0 62,48Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,49A1.5,1.5 0 1,0 61,52A1.5,1.5 0 0,0 61,49Z"/>
+
+    <!-- Nose & Mouth -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M48,56l2,3 2,-3Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M32,56A3,2 0 1,0 32,60A3,2 0 0,0 32,56Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M68,56A3,2 0 1,0 68,60A3,2 0 0,0 68,56Z"/>
+</vector>

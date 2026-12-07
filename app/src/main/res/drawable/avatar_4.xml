@@ -1,0 +1,77 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Perfect Base Circle -->
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M50,0A50,50 0 1,1 50,100A50,50 0 1,1 50,0Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M50,3A47,47 0 1,1 50,97A47,47 0 1,1 50,3Z"/>
+    <path
+        android:fillColor="#FFF5F7"
+        android:pathData="M50,6A44,44 0 1,1 50,94A44,44 0 1,1 50,6Z"/>
+
+    <!-- Twin Tails Hair -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M24,30C12,38 12,68 28,72C22,58 24,42 24,30Z"/>
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M76,30C88,38 88,68 72,72C78,58 76,42 76,30Z"/>
+
+    <!-- Hair Ribbons -->
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M22,28l4,4 -4,4 -4,-4Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M78,28l4,4 -4,4 -4,-4Z"/>
+
+    <!-- Face Base -->
+    <path
+        android:fillColor="#FFF5F7"
+        android:pathData="M32,38C32,28 68,28 68,38C68,54 60,62 50,62C40,62 32,54 32,38Z"/>
+
+    <!-- Hair Bangs -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M30,34C36,40 42,40 45,34C48,42 52,42 55,34C58,40 64,40 70,34C68,24 32,24 30,34Z"/>
+
+    <!-- Eyes (Wink Right Eye) -->
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M38,42A4,6 0 1,0 38,54A4,6 0 0,0 38,42Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M38,44A2.5,4 0 1,0 38,52A2.5,4 0 0,0 38,44Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,44A1.5,1.5 0 1,0 37,47A1.5,1.5 0 0,0 37,44Z"/>
+
+    <!-- Winking Eye -->
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M58,48C62,44 66,48 70,48"
+        android:strokeColor="#2D2124"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"/>
+
+    <!-- Blush & Mouth -->
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M35,52A3,1.5 0 1,0 35,55A3,1.5 0 0,0 35,52Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M65,52A3,1.5 0 1,0 65,55A3,1.5 0 0,0 65,52Z"/>
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M48,54C48,58 52,58 52,54Z"/>
+
+    <!-- Clothes -->
+    <path
+        android:fillColor="#C98895"
+        android:pathData="M32,68C32,62 40,60 50,60C60,60 68,62 68,68v26H32Z"/>
+</vector>

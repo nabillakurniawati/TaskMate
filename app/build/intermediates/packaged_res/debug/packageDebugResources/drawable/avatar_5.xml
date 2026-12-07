@@ -1,0 +1,85 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Perfect Base Circle -->
+    <path
+        android:fillColor="#FFF4E5"
+        android:pathData="M50,0A50,50 0 1,1 50,100A50,50 0 1,1 50,0Z"/>
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M50,3A47,47 0 1,1 50,97A47,47 0 1,1 50,3Z"/>
+    <path
+        android:fillColor="#FFF5F7"
+        android:pathData="M50,6A44,44 0 1,1 50,94A44,44 0 1,1 50,6Z"/>
+
+    <!-- Cat Ears -->
+    <path
+        android:fillColor="#C98895"
+        android:pathData="M30,22L20,40L40,34Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M29,26L23,38L37,33Z"/>
+
+    <path
+        android:fillColor="#C98895"
+        android:pathData="M70,22L80,40L60,34Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M71,26L77,38L63,33Z"/>
+
+    <!-- Cat Head -->
+    <path
+        android:fillColor="#DAABB5"
+        android:pathData="M24,48C24,32 76,32 76,48C76,66 66,74 50,74C34,74 24,66 24,48Z"/>
+
+    <!-- Cat Body -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M32,70C32,64 40,62 50,62C60,62 68,64 68,70v24H32Z"/>
+    <path
+        android:fillColor="#FAA943"
+        android:pathData="M48,68A3,3 0 1,0 52,68A3,3 0 1,0 48,68Z"/>
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M36,46A4,6 0 1,0 36,58A4,6 0 0,0 36,46Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,47A1.5,1.5 0 1,0 35,50A1.5,1.5 0 0,0 35,47Z"/>
+
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M64,46A4,6 0 1,0 64,58A4,6 0 0,0 64,46Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63,47A1.5,1.5 0 1,0 63,50A1.5,1.5 0 0,0 63,47Z"/>
+
+    <!-- Whiskers -->
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M22,50h12v2h-12Z"/>
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M20,56h12v2h-12Z"/>
+
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M66,50h12v2h-12Z"/>
+    <path
+        android:fillColor="#2D2124"
+        android:pathData="M68,56h12v2h-12Z"/>
+
+    <!-- Snout & Mouth -->
+    <path
+        android:fillColor="#B66878"
+        android:pathData="M48,54l2,3 2,-3Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M32,54A2.5,1.5 0 1,0 32,57A2.5,1.5 0 0,0 32,54Z"/>
+    <path
+        android:fillColor="#EFC3CA"
+        android:pathData="M68,54A2.5,1.5 0 1,0 68,57A2.5,1.5 0 0,0 68,54Z"/>
+</vector>
